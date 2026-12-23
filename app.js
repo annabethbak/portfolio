@@ -6,12 +6,12 @@
   var meta = document.querySelector('meta[name="description"]');
 
   var TITLE = {
-    en: 'Sueyong Park — Non-tech builder & aspiring Tech PM',
-    ko: '박수용 — 비전공 빌더, 테크 PM 지망'
+    en: 'Sueyong Park | Project Operations, Research & Digital Products',
+    ko: '박수용 | 프로젝트 운영·리서치·디지털 제품'
   };
   var DESC = {
-    en: 'Sueyong Park builds small digital tools with AI: a work portal for a public-sector office, a Korean-learning sitcom, learning sites, and coloring books on Amazon KDP. Bilingual in Korean and English.',
-    ko: '박수용은 AI와 함께 작은 도구를 만듭니다. 공공 행정 업무 포털, 한국어 학습 시트콤, 학습 사이트, 아마존 KDP 컬러링북. 한국어와 영어로 씁니다.'
+    en: 'Sueyong Park: project and programme operations, research, content quality review, and AI-assisted digital products.',
+    ko: '박수용의 한영 포트폴리오. 프로젝트·사업 운영, 리서치, 콘텐츠 품질 검수, AI 활용 디지털 제품 기획.'
   };
 
   function setLang(lang, save) {
